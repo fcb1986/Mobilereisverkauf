@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -27 220 220" role="img" aria-label="Sparschwein mit goldenem Füllstand">
+<defs><linearGradient id="pink" x2="0.3" y2="1"><stop stop-color="#ffe2df"/><stop offset="1" stop-color="#f38a8a"/></linearGradient><path id="pig" d="M37 78Q48 56 70 51L66 32Q84 31 97 46C203 34 212 115 173 132L170 150H148L144 140Q105 150 81 139L76 150H55L52 129Q35 118 34 109Z"/><clipPath id="inside"><use href="#pig"/></clipPath></defs>
+<ellipse cx="110" cy="151" rx="86" ry="7" fill="#10382f"/><path d="M185 88C224 83 200 60 197 77Q196 88 215 73" fill="none" stroke="#ffabab" stroke-width="5" stroke-linecap="round"/>
+<use href="#pig" fill="url(#pink)"/><rect id="fill" clip-path="url(#inside)" width="210" height="160" y="151" fill="#ffc047"/>
+<path d="M109 56Q127 54 143 59" stroke="#672e32" stroke-width="6" stroke-linecap="round" fill="none"/>
+<ellipse cx="35" cy="94" rx="16" ry="20" fill="#ff9499"/><path d="M29 91v6m11-6v6" stroke="#993f50" stroke-width="4" stroke-linecap="round"/><circle cx="65" cy="79" r="5" fill="#422733"/><ellipse cx="76" cy="93" rx="10" ry="6" fill="#f57b81"/><path d="M54 109q9 9 18-1" fill="none" stroke="#68323a" stroke-width="3" stroke-linecap="round"/>
+<g id="coin"><circle cx="128" cy="23" r="20" fill="#ffbf35" stroke="#ffe190" stroke-width="4"/><text x="128" y="31" font-size="24" font-weight="800" text-anchor="middle" fill="#965314">€</text></g><path fill="#ffeda4" d="M37 25l3 9 9 3-9 3-3 9-3-9-9-3 9-3zm144 0 3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></svg>

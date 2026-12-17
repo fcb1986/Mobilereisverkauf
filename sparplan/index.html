@@ -1,0 +1,96 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Armins Sparplan 2027</title>
+<meta name="theme-color" content="#d94343"><link rel="manifest" href="./manifest.json"><link rel="icon" type="image/png" sizes="192x192" href="./sparplan-192.png"><meta name="mobile-web-app-capable" content="yes"><style>
+*{box-sizing:border-box}body{margin:auto;padding:26px 16px 40px;max-width:740px;background:#faf9f4;color:#163d34;font:16px system-ui}header,.line,summary,label{display:flex;align-items:center;justify-content:space-between;gap:10px}h1,h2{letter-spacing:-.04em;margin:0}h1{font-size:clamp(22px,5vw,32px)}header b{background:#deeddf;padding:6px 12px;border-radius:20px}section{margin:20px 0 14px;padding:22px;border-radius:26px;color:white;background:linear-gradient(125deg,#113e35,#1b5746);overflow:hidden}svg{width:44%;max-width:220px;margin:-8px -10px -8px 0}strong{font-size:clamp(32px,8vw,52px);letter-spacing:-.045em;display:block;margin:4px 0;white-space:nowrap}small,footer{font-size:14px}section small{color:#dcf4e3}progress{appearance:none;width:100%;height:11px;border:none;border-radius:10px;overflow:hidden;background:#497465;margin:18px 0 8px}progress::-webkit-progress-bar{background:#497465}progress::-webkit-progress-value{background:#c9f687;border-radius:9px}progress::-moz-progress-bar{background:#c9f687}button{font:inherit;font-weight:700;color:inherit;background:#cbf28a;border:0;border-radius:16px;cursor:pointer;padding:15px;width:100%;line-height:1.55}button small{display:block;font-weight:500}h2{font-size:22px;margin:26px 0 12px}details{background:white;border:1px solid #e0e5de;border-radius:16px;margin-bottom:10px;overflow:hidden}summary,label{cursor:pointer;padding:16px}summary::-webkit-details-marker{display:none}summary b,label span{flex:1}summary:after{content:'⌄';font-size:20px;line-height:1;transform:translateY(-3px)}details[open] summary:after{transform:rotate(180deg)}summary small,footer,label small{color:#516a61}label{border-top:1px solid #eef0ea}label small{display:block;margin-top:3px}input{width:24px;height:24px;accent-color:#187353;margin:0 6px 0 0}label:has(:checked){background:#eff9e9}footer{text-align:center;margin:24px 0}#fill{transition:y .5s}@media(max-width:370px){section{padding:16px}svg{width:39%}small{font-size:13px}}
+
+html{background:linear-gradient(#ffe4c7,#fff7ed) fixed;scroll-padding-top:100px}
+body{max-width:none;padding:0 0 95px;font:18px Arial,sans-serif;background:none;color:#1f2937}
+header{display:block;text-align:center;background:linear-gradient(135deg,#d94343,#a72d2d);color:white;position:sticky;top:0;z-index:3;box-shadow:0 4px 18px #0002;padding:14px 6px}
+h1{font-size:clamp(21px,6.6vw,27px);letter-spacing:0;margin-bottom:4px}
+article{max-width:580px;margin:auto;padding:14px}
+section,details,.report{background:white;border:1px solid #ffd7b5;box-shadow:0 8px 24px #501e0a20;border-radius:18px;padding:15px;margin:0 0 14px;color:#7c2d12}
+section small,summary small,footer,label small{color:#684537}
+section .line:first-child{background:#fff7ed;padding:12px;border-radius:14px}
+strong{color:#20803a;font-size:clamp(28px,8vw,42px)}
+svg{max-width:165px;margin:0}
+progress{background:#ffead6}progress::-webkit-progress-bar{background:#ffead6}progress::-webkit-progress-value{background:#208b3a}progress::-moz-progress-bar{background:#208b3a}
+button{color:white;background:#187b35;border-radius:13px;font-size:20px;box-shadow:0 3px 8px #0002;padding:11px}
+h2{color:#7c2d12;letter-spacing:0;margin:12px 0}
+details{padding:0}label{color:#1f2937;border-color:#ffe2c7;scroll-margin-bottom:90px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff7edf7;border-top:1px solid #ffd7b5;padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:10px}
+nav button{max-width:271px;font-size:17px;background:#b73535}nav button+button{background:#a84b00}
+.report{margin-top:20px}table{width:100%;font-size:16px;border-collapse:collapse;margin-bottom:14px}td,th{padding:10px 2px;text-align:right;border-bottom:1px solid #ffd7b5}td:first-child,th:first-child{text-align:left}
+@media print{header,section,nav,main,footer,article>.line,button{display:none!important}.report[hidden],.report{display:block!important;box-shadow:none;border:0}html{background:white}}
+</style>
+<header><h1>🐷 Armins Sparplan 2027</h1><small>52 Freitage · 1. Januar bis 24. Dezember</small></header><article><button hidden id="install" style="background:#b73535;margin-bottom:12px">📲 App installieren</button><section aria-live="polite">
+<div class="line"><div><small>Schon gespart</small><strong id="sum"></strong><small>von 1.378 €</small></div>
+<svg viewBox="0 0 220 166" role="img" aria-label="Sparschwein mit goldenem Füllstand">
+<defs><linearGradient id="pink" x2="0.3" y2="1"><stop stop-color="#ffe2df"/><stop offset="1" stop-color="#f38a8a"/></linearGradient><path id="pig" d="M37 78Q48 56 70 51L66 32Q84 31 97 46C203 34 212 115 173 132L170 150H148L144 140Q105 150 81 139L76 150H55L52 129Q35 118 34 109Z"/><clipPath id="inside"><use href="#pig"/></clipPath></defs>
+<ellipse cx="110" cy="151" rx="86" ry="7" fill="#10382f"/><path d="M185 88C224 83 200 60 197 77Q196 88 215 73" fill="none" stroke="#ffabab" stroke-width="5" stroke-linecap="round"/>
+<use href="#pig" fill="url(#pink)"/><rect id="fill" clip-path="url(#inside)" width="210" height="160" y="151" fill="#ffc047"/>
+<path d="M109 56Q127 54 143 59" stroke="#672e32" stroke-width="6" stroke-linecap="round" fill="none"/>
+<ellipse cx="35" cy="94" rx="16" ry="20" fill="#ff9499"/><path d="M29 91v6m11-6v6" stroke="#993f50" stroke-width="4" stroke-linecap="round"/><circle cx="65" cy="79" r="5" fill="#422733"/><ellipse cx="76" cy="93" rx="10" ry="6" fill="#f57b81"/><path d="M54 109q9 9 18-1" fill="none" stroke="#68323a" stroke-width="3" stroke-linecap="round"/>
+<g id="coin"><circle cx="128" cy="23" r="20" fill="#ffbf35" stroke="#ffe190" stroke-width="4"/><text x="128" y="31" font-size="24" font-weight="800" text-anchor="middle" fill="#965314">€</text></g><path fill="#ffeda4" d="M37 25l3 9 9 3-9 3-3 9-3-9-9-3 9-3zm144 0 3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></svg></div>
+<progress id="bar" max="1378" aria-label="Sparfortschritt"></progress><div class="line"><b id="percent"></b><small id="rest"></small></div></section>
+<button id="next"></button><div class="line"><h2>Deine Freitage</h2><small id="count"></small></div><main></main><footer>Deine Häkchen werden nur in diesem Browser gespeichert.</footer><div class="report" hidden><h2>Jahresübersicht 2027</h2><table><thead><tr><th>Monat</th><th>Gespart</th><th>Ziel</th></tr></thead><tbody></tbody></table><button onclick="window.print()">Drucken / PDF</button></div></article><nav><button id="home">🐷 Sparplan</button><button id="stats">📊 Übersicht</button></nav>
+<script>
+const $=s=>document.querySelector(s),key='armin52-2027',euro=n=>n.toLocaleString('de-DE')+' €',weeks=Array.from({length:52},(_,i)=>({n:i+1,d:new Date(2027,0,1+i*7,12)})),month=d=>d.toLocaleString('de-DE',{month:'long'}),date=d=>d.getDate()+'. '+month(d)
+let paid=new Set()
+function warn(){$('footer').innerText='Speichern nicht möglich. Die Häkchen gelten nur bis zum Schließen oder Neuladen.'}
+try{paid=new Set(JSON.parse(localStorage.getItem(key)||'[]'));localStorage.setItem(key,JSON.stringify([...paid]))}catch{warn()}
+for(let m=0;m<12;m++){
+const group=weeks.filter(w=>w.d.getMonth()===m)
+$('main').insertAdjacentHTML('beforeend','<details><summary><b>'+month(group[0].d)+'</b><small></small></summary>'+group.map(({n,d})=>'<label><input type="checkbox" value="'+n+'"><span>Freitag, '+date(d)+'<small>Woche '+n+'</small></span><b>'+euro(n)+'</b></label>').join('')+'</details>')
+}
+function draw(){
+let total=0,rows=""
+for(const el of document.querySelectorAll('details')){
+let s=0,t=0
+for(const box of el.querySelectorAll('input')){
+const n=+box.value;t+=n;box.checked=paid.has(n);if(box.checked)s+=n
+}
+rows+='<tr><td>'+el.querySelector('b').textContent+'</td><td>'+euro(s)+'</td><td>'+euro(t)+'</td></tr>';total+=s;el.querySelector('small').textContent=euro(s)+' von '+euro(t)
+}
+$('tbody').innerHTML=rows+'<tr><th>Gesamt</th><th>'+euro(total)+'</th><th>1.378 €</th></tr>';$('#sum').textContent=euro(total);$('#bar').value=total;$('#fill').setAttribute('y',151-120*total/1378)
+$('#percent').textContent=(total/1378).toLocaleString('de-DE',{style:'percent',maximumFractionDigits:1})
+$('#rest').textContent=total===1378?'Ziel erreicht!':'Noch '+euro(1378-total)
+$('#count').textContent=paid.size+' von 52 erledigt'
+const w=weeks.find(w=>!paid.has(w.n))
+$('#next').disabled=!w
+$('#next').innerHTML=w?euro(w.n)+' als gespart abhaken<small>Woche '+w.n+' · Freitag, '+date(w.d)+'</small>':'Geschafft, Armin! Alle 52 Wochen sind voll.'
+return w
+}
+function change(n,on){
+on?paid.add(n):paid.delete(n)
+try{localStorage.setItem(key,JSON.stringify([...paid]))}catch{warn()}
+draw()
+if(on&&!matchMedia('(prefers-reduced-motion: reduce)').matches)$('#coin').animate([{transform:'translateY(-20px)'},{transform:'translateY(30px)',opacity:0},{opacity:1}],550)
+}
+$('main').onchange=e=>change(+e.target.value,e.target.checked)
+$('#next').onclick=()=>{const w=weeks.find(w=>!paid.has(w.n));if(w){change(w.n,true);document.querySelectorAll('details')[w.d.getMonth()].open=true}}
+document.querySelectorAll('details')[draw()?.d.getMonth()??11].open=true
+function view(stats){
+for(const el of document.querySelectorAll('article>.line,main,#next,footer'))el.hidden=stats
+$('article>.line').style.display=stats?'none':'flex'
+$('.report').hidden=!stats
+window.scrollTo(0,0)
+}
+$('#home').onclick=()=>view(false)
+$('#stats').onclick=()=>view(true)
+if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{})
+const installButton=$('#install')
+let promptEvent
+window.addEventListener('beforeinstallprompt',event=>{
+if(matchMedia('(display-mode: standalone)').matches)return
+event.preventDefault()
+promptEvent=event
+installButton.hidden=false
+})
+installButton.onclick=async()=>{
+if(!promptEvent)return
+const event=promptEvent
+promptEvent=null
+installButton.hidden=true
+await event.prompt()
+}
+window.addEventListener('appinstalled',()=>{installButton.hidden=true;promptEvent=null})
+</script></html>
